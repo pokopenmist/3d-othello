@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="美しい3Dグラフィックで楽しむオセロゲーム。ブラウザで今すぐプレイ！">
+    <meta name="keywords" content="オセロ, Othello, 3D, ゲーム, ブラウザゲーム, リバーシ">
+    <meta property="og:title" content="3D オセロ - 3D Othello Game">
+    <meta property="og:description" content="美しい3Dグラフィックで楽しむオセロゲーム">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>3D オセロ - 3D Othello Game</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%231a1a1a'/><circle cx='50' cy='50' r='35' fill='%23fff'/></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    
+    <h1>3D OTHELLO</h1>
+    
+    <div class="status-bar">
+        <div class="player-info" id="black-player">
+            <div class="player-disc black"></div>
+            <span class="player-name">BLACK</span>
+            <span class="player-score" id="black-score">2</span>
+        </div>
+        <div class="player-info" id="white-player">
+            <div class="player-disc white"></div>
+            <span class="player-name">WHITE</span>
+            <span class="player-score" id="white-score">2</span>
+        </div>
+    </div>
+    
+    <div class="game-container">
+        <div class="board-wrapper">
+            <div class="board" id="board"></div>
+        </div>
+    </div>
+    
+    <div class="message" id="message"></div>
+    
+    <div class="controls">
+        <button class="btn btn-primary" id="new-game-btn">NEW GAME</button>
+        <button class="btn btn-secondary" id="hints-btn">HINTS: ON</button>
+    </div>
+    
+    <div class="game-over-overlay" id="game-over">
+        <div class="game-over-content">
+            <div class="winner-text" id="winner-text">WINNER!</div>
+            <div class="final-score" id="final-score">BLACK: 32 - WHITE: 32</div>
+            <button class="btn btn-primary" id="play-again-btn">PLAY AGAIN</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2024 3D Othello | Made with ❤️</p>
+    </footer>
+
+    <script src="game.js"></script>
+</body>
+</html>
